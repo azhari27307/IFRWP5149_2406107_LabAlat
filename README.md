@@ -47,3 +47,14 @@ COLLABORATION
 **Kakas:** draw.io
 
 **Status Latihan Pertemuan:** ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS
+
+**Status Latihan Pertemuan:** SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN
+
+# Pertemuan 08
+
+**Identitas:** 2406107 Azhari Ahmad Fauzani
+
+**Kakas:** draw.io
+
+**Status Latihan Pertemuan:** SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN 
+SKENARIO DAN KANDIDAT CLASS
