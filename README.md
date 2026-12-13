@@ -50,7 +50,7 @@ COLLABORATION
 
 **Status Latihan Pertemuan:** SKENARIO USE CASE: DARI DIAGRAM KE LANGKAH KEGIATAN
 
-# Pertemuan 08
+# Pertemuan 07
 
 **Identitas:** 2406107 Azhari Ahmad Fauzani
 
@@ -58,3 +58,12 @@ COLLABORATION
 
 **Status Latihan Pertemuan:** SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN 
 SKENARIO DAN KANDIDAT CLASS
+
+# Pertemuan 08
+
+**Identitas:** 2406107 Azhari Ahmad Fauzani
+
+**Kakas:** draw.io
+
+**Status Latihan Pertemuan:** CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE
+MODEL DESAIN
