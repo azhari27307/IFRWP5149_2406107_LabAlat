@@ -67,3 +67,12 @@ SKENARIO DAN KANDIDAT CLASS
 
 **Status Latihan Pertemuan:** CLASS DIAGRAM DESAIN: DARI KEBUTUHAN DAN SKENARIO KE
 MODEL DESAIN
+
+# Pertemuan 09
+
+**Identitas:** 2406107 Azhari Ahmad Fauzani
+
+**Kakas:** draw.io
+
+**Status Latihan Pertemuan:** COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE
+KOMPONEN PERANGKAT LUNAK
