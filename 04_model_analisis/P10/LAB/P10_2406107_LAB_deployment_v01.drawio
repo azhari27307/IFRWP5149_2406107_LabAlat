@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Deployment" id="hH83cPYuwav45ipVdBlh">
+    <mxGraphModel dx="934" dy="597" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-2" parent="1" style="shape=cube;html=0;flipH=1;size=15;verticalAlign=top;spacingTop=20;fontStyle=1;fontSize=11;whiteSpace=wrap;darkOpacity=0.05;fillColor=#EAF1FB;strokeColor=#6C8EBF;" value="&lt;&lt;device&gt;&gt;&#xa;Perangkat Pengguna" vertex="1">
+          <mxGeometry height="500" width="270" x="30" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-3" parent="1" style="shape=cube;html=0;flipH=1;size=15;verticalAlign=top;spacingTop=20;fontStyle=1;fontSize=11;whiteSpace=wrap;darkOpacity=0.05;fillColor=#EAF1FB;strokeColor=#6C8EBF;" value="Server Aplikasi" vertex="1">
+          <mxGeometry height="530" width="330" x="380" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-4" parent="1" style="shape=cube;html=0;flipH=1;size=15;verticalAlign=top;spacingTop=20;fontStyle=1;fontSize=11;whiteSpace=wrap;darkOpacity=0.05;fillColor=#EAF1FB;strokeColor=#6C8EBF;" value="Server Basis Data" vertex="1">
+          <mxGeometry height="500" width="260" x="790" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-5" parent="1" style="rounded=0;html=0;dashed=1;verticalAlign=top;spacingTop=4;fontStyle=1;fontSize=11;whiteSpace=wrap;fillColor=#ffffff;strokeColor=#6C8EBF;" value="&lt;&lt;executionEnvironment&gt;&gt;&#xa;Lingkungan Eksekusi Aplikasi" vertex="1">
+          <mxGeometry height="460" width="285" x="400" y="105" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-6" parent="1" style="shape=note;html=0;size=14;whiteSpace=wrap;fontSize=11;fillColor=#FFF7DF;strokeColor=#D6B656;" value="&lt;&lt;artifact&gt;&gt;&#xa;Antarmuka Peminjaman" vertex="1">
+          <mxGeometry height="55" width="170" x="95" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-7" parent="1" style="rounded=0;html=0;whiteSpace=wrap;fontSize=11;fontStyle=1;spacingRight=18;fillColor=#E6F2E3;strokeColor=#82B366;" value="&lt;&lt;component&gt;&gt;&#xa;Antarmuka Peminjaman" vertex="1">
+          <mxGeometry height="48" width="170" x="95" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-8" parent="1" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="15" width="14" x="245" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-9" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="205" as="sourcePoint" />
+            <mxPoint x="180" y="245" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-10" parent="1" style="text;html=0;fontSize=10;align=left;" value="&lt;&lt;manifest&gt;&gt;" vertex="1">
+          <mxGeometry height="18" width="90" x="186" y="215" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-11" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95" y="177.5" as="sourcePoint" />
+            <mxPoint x="30" y="177.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-12" parent="1" style="text;html=0;fontSize=9;align=center;" value="&lt;&lt;deploy&gt;&gt;" vertex="1">
+          <mxGeometry height="16" width="75" x="25" y="157.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-13" parent="1" style="shape=note;html=0;size=14;whiteSpace=wrap;fontSize=11;fillColor=#FFF7DF;strokeColor=#D6B656;" value="&lt;&lt;artifact&gt;&gt;&#xa;Layanan Peminjaman" vertex="1">
+          <mxGeometry height="55" width="190" x="470" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-14" parent="1" style="rounded=0;html=0;whiteSpace=wrap;fontSize=11;fontStyle=1;spacingRight=18;fillColor=#E6F2E3;strokeColor=#82B366;" value="&lt;&lt;component&gt;&gt;&#xa;Pengelola Peminjaman" vertex="1">
+          <mxGeometry height="48" width="190" x="470" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-15" parent="1" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="15" width="14" x="640" y="271" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-16" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="225" as="sourcePoint" />
+            <mxPoint x="565" y="265" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-17" parent="1" style="text;html=0;fontSize=10;align=left;" value="&lt;&lt;manifest&gt;&gt;" vertex="1">
+          <mxGeometry height="18" width="90" x="571" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-18" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="197.5" as="sourcePoint" />
+            <mxPoint x="400" y="197.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-19" parent="1" style="text;html=0;fontSize=9;align=center;" value="&lt;&lt;deploy&gt;&gt;" vertex="1">
+          <mxGeometry height="16" width="75" x="395" y="177.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-20" parent="1" style="shape=note;html=0;size=14;whiteSpace=wrap;fontSize=11;fillColor=#FFF7DF;strokeColor=#D6B656;" value="&lt;&lt;artifact&gt;&gt;&#xa;Layanan Peralatan" vertex="1">
+          <mxGeometry height="55" width="190" x="470" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-21" parent="1" style="rounded=0;html=0;whiteSpace=wrap;fontSize=11;fontStyle=1;spacingRight=18;fillColor=#E6F2E3;strokeColor=#82B366;" value="&lt;&lt;component&gt;&gt;&#xa;Pengelola Peralatan" vertex="1">
+          <mxGeometry height="48" width="190" x="470" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-22" parent="1" style="shape=module;jettyWidth=8;jettyHeight=4;fillColor=#ffffff;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="15" width="14" x="640" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-23" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="565" y="425" as="sourcePoint" />
+            <mxPoint x="565" y="465" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-24" parent="1" style="text;html=0;fontSize=10;align=left;" value="&lt;&lt;manifest&gt;&gt;" vertex="1">
+          <mxGeometry height="18" width="90" x="571" y="435" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-25" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="397.5" as="sourcePoint" />
+            <mxPoint x="400" y="397.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-26" parent="1" style="text;html=0;fontSize=9;align=center;" value="&lt;&lt;deploy&gt;&gt;" vertex="1">
+          <mxGeometry height="16" width="75" x="395" y="377.5" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-27" parent="1" style="shape=note;html=0;size=14;whiteSpace=wrap;fontSize=11;fillColor=#FFF7DF;strokeColor=#D6B656;" value="&lt;&lt;artifact&gt;&gt;&#xa;Basis Data LabAlat&#xa;(contoh keputusan desain)" vertex="1">
+          <mxGeometry height="70" width="160" x="860" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-28" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;dashed=1;endArrow=open;endSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="860" y="185" as="sourcePoint" />
+            <mxPoint x="790" y="185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-29" parent="1" style="text;html=0;fontSize=9;align=center;" value="&lt;&lt;deploy&gt;&gt;" vertex="1">
+          <mxGeometry height="16" width="75" x="785" y="165" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-30" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="340" as="sourcePoint" />
+            <mxPoint x="380" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-31" parent="1" style="text;html=0;fontSize=10;align=center;" value="comunication&#xa;path" vertex="1">
+          <mxGeometry height="30" width="80" x="300" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-32" edge="1" parent="1" style="html=0;fontSize=10;labelBackgroundColor=#ffffff;endArrow=none;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="710" y="340" as="sourcePoint" />
+            <mxPoint x="790" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Rym4ku2uvfvT4F0NJZRV-33" parent="1" style="text;html=0;fontSize=10;align=center;" value="comunication&#xa;path" vertex="1">
+          <mxGeometry height="30" width="80" x="710" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="_CMX64NMcrBvjyoiXINx-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Node dan artifact basis data adalah contoh keputusan desain. Dokumen tidak menetapkan penyimpanan persisten, sehingga artifact ini tidak memanifestasikan komponen Pertemuan 9 dan node ini tidak wajib digambar." vertex="1">
+          <mxGeometry height="30" width="200" x="800" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="_CMX64NMcrBvjyoiXINx-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="Artifact antarmuka ditempatkan pada perangkat pemakai. Penempatan ini keputusan desain contoh; dokumen tidak menetapkan perangkatnya." vertex="1">
+          <mxGeometry height="30" width="200" x="45" y="360" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

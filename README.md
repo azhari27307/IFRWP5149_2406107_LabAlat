@@ -76,3 +76,12 @@ MODEL DESAIN
 
 **Status Latihan Pertemuan:** COMPONENT DIAGRAM: DARI CLASS DAN PACKAGE KE
 KOMPONEN PERANGKAT LUNAK
+
+# Pertemuan 10
+
+**Identitas:** 2406107 Azhari Ahmad Fauzani
+
+**Kakas:** draw.io
+
+**Status Latihan Pertemuan:** DEPLOYMENT DIAGRAM: DARI KOMPONEN KE LINGKUNGAN
+IMPLEMENTASI
