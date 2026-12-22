@@ -1,11 +1,15 @@
-ID artefak         : P04
-Judul              : USE CASE DIAGRAM LANJUTAN : GENERALIZATION DAN COLABORATION
-Pertemuan          : 04
-Sumber kebutuhan   : Modul
-Jenis/status       : Use case diagram / relasi
-Kakas              : [drawio]
-Pembuat            : Azhari Ahmad Fauzani_2406107
-Versi dan tanggal  : v01 / 19/10/2026
-Asumsi             : 
-Pemeriksaan        : 
-Riwayat revisi     : 
+# IDENTITAS ARTEFAK
+
+| Atribut | Keterangan |
+|---|---|
+| **ID Artefak** | P04 |
+| **Judul** | USE CASE DIAGRAM LANJUTAN: GENERALIZATION DAN COLABORATION |
+| **Pertemuan** | 04 |
+| **Sumber Kebutuhan** | Modul |
+| **Jenis/Status** | Use Case Diagram / Relasi |
+| **Kakas** | Draw.io |
+| **Pembuat** | Azhari Ahmad Fauzani_2406107 |
+| **Versi dan Tanggal** | v01 / 19/10/2026 |
+| **Asumsi** | - |
+| **Pemeriksaan** | - |
+| **Riwayat Revisi** | - |
